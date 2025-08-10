@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Графік чергувань духовенства</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="container">
+      <h1>Розклад чергувань священників</h1>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#schedule">Перегляд</a></li>
+          <li><a href="#about">Про додаток</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="main-content container">
+    <section id="shedule" class="shedule-section">
+      <h2>Поточний розклад</h2>
+      <div class="date-range-selector">
+        <label for="startDate">З: </label>
+        <input type="date" id="startDate" value="2025-08-11">
+        <label for="endDate">По:</label>
+        <input type="date" id="endDate" value="2025-08-17">
+        <button id="showScheduleBtn">Показати розклад</button>
+      </div>
+      <div id="scheduleDisplay" class="schedule-display">
+        <p class="loading-message">Завантаження розкладу...</p>
+      </div>
+    </section>
+  </main>
+  <footer class="main-footer">
+    <div class="container">
+        <p>&copy; 2025 Графік Чергувань. Всі права захищено.</p>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
